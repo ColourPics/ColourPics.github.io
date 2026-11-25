@@ -40,12 +40,9 @@
  - Tree Bush Foam Flock
 
 ## Model kits
- - Trazyn The Infinite (Wait for new model if possible)
- - Heavy Lokhust Destroyer x4
- - Immortals x2
+ - Heavy Lokhust Destroyer x3
  - Ophydian Destroyers
- - Monolith
- - Canoptek Doomstalker
+ - Doom Scythe
 
 ## Misc
  - 9L Really Useful Boxes
