@@ -18,6 +18,8 @@
 
  - [De Buyer Flexible Rounded Scraper](https://www.souschef.co.uk/products/de-buyer-flexible-rounded-scraper) - £1.99
 
+ - [Dreamfarm Supoon Sit Up Scraping Spoon](https://www.johnlewis.com/dreamfarm-supoon-sit-up-scraping-spoon-black/p115425464)
+
 ## £20>x<£30
 
  - [Splatter Enamel Roasting Pan (26cm)](https://www.souschef.co.uk/products/splatter-fest-enamel-roasting-and-serving-dish-yellow-21cm?variant=39400465727546) - £26.99
@@ -63,6 +65,8 @@
  - [Floyd Retro Floor Lamp (Burgundy)](https://www.dunelm.com/product/floyd-retro-floor-lamp-1000267175?colour=Burgundy&defaultSkuId=30970689)
  - [Black + Blum meal perp boxes (small)](https://black-blum.com/products/meal-prep-box-set-5?_gl=1*1a2qdwn*_up*MQ..&gclid=CjwKCAjwn67VBhBnEiwAXUIN1YJ3wP39OiN-MIMEhMlYUXP8zq-9E5Li_Nz8fOBRt08ZIS3zJlEeRRoCwDwQAvD_BwE&gbraid=0AAAAACuqAhSRTB2yBS2e3xMnHsJ4CnUJT#slr-1fw12mwg1c2o)
  - [IKEA Billy bookcase (brown walnut effect)](https://www.ikea.com/gb/en/p/billy-bookcase-brown-walnut-effect-50508652/#content)
+ - [Stainless Steel Deep Stock Pot 30cm](https://www.nisbets.co.uk/vogue-deep-stockpot-20500ml/t193)
+ - [Vogue Stainless Steel Pan Lid 30cm](https://www.nisbets.co.uk/vogue-stainless-steel-saucepan-lid-300mm/t134)
 
 
 ## x>£100
