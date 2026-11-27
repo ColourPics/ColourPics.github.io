@@ -49,6 +49,8 @@
 
  - [Shelf (60cm x 14cm)](https://www.diy.com/departments/shelf-invisible-brackets-140mm-walnut-60cm/5056792147336_BQ.prd)
 
+ - [Aarke Pure Filter Granules 9-pack](https://uk.aarke.com/products/pure-filter-granules-9-pack)
+
 ## £60>x<£100
 
  - [Anova Vacuum Sealer](https://www.souschef.co.uk/products/anova-sous-vide-vacuum-sealer) - £79.99
@@ -60,6 +62,7 @@
  - [COSORI 5L Rice Cooker](https://cosori.co.uk/products/cosori-5l-rice-cooker?gad_source=1&gad_campaignid=24275852356&gbraid=0AAAAA-5BBq3VZBjHDw1ykqYfWUEmkfspa&gclid=CjwKCAjw56zWBhB0EiwAdPOQOROnQdt3_CGwA_0O-Wi7Vx4tv2gbUUSzbzv1K93xfdKYJft1dmzpbhoCt3oQAvD_BwE)
  - [Floyd Retro Floor Lamp (Burgundy)](https://www.dunelm.com/product/floyd-retro-floor-lamp-1000267175?colour=Burgundy&defaultSkuId=30970689)
  - [Black + Blum meal perp boxes (small)](https://black-blum.com/products/meal-prep-box-set-5?_gl=1*1a2qdwn*_up*MQ..&gclid=CjwKCAjwn67VBhBnEiwAXUIN1YJ3wP39OiN-MIMEhMlYUXP8zq-9E5Li_Nz8fOBRt08ZIS3zJlEeRRoCwDwQAvD_BwE&gbraid=0AAAAACuqAhSRTB2yBS2e3xMnHsJ4CnUJT#slr-1fw12mwg1c2o)
+ - [IKEA Billy bookcase (brown walnut effect)](https://www.ikea.com/gb/en/p/billy-bookcase-brown-walnut-effect-50508652/#content)
 
 
 ## x>£100
@@ -84,7 +87,11 @@
 
  - [End grain chopping board (any)](https://hardwoodchoppingboards.co.uk/product-category/chopping-boards/)
 
+ - [Shoe Bench](https://www.debenhams.com/product/yqjjgl-3-tier-shoe-bench-with-cushioned-seat-walnut-80cm-entryway-solid-wood_p-6fc7dc02-37d8-4dcd-8dff-1f7a44a6a001?colour=Walnut&size=80cm)
 
+ - [Linen Fitted Sheet (king, tumaric)](https://bedthreads.co.uk/products/turmeric-100-flax-linen-fitted-sheet?variant=40706303262916)
+
+ - [Aarke Kettle Steel](https://uk.aarke.com/products/kettle-steel)
 
 ## Books
 
