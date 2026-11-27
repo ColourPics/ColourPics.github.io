@@ -19,6 +19,8 @@
  - [Proviz Fully Reflective Running Cap](https://provizsports.com/products/reflect360-running-cap)
  - [Running insoles (size 5-6)](https://enertor.com/products/px1-running-insoles)
  - [Styrkr nutrition taster kit](https://styrkr.com/products/taster-kit-1)
+ - [Vortex Wind Block Gloves (s)](https://uk.janji.com/collections/cold-weather-accessories/products/vortex-wind-block-gloves?variant=64917553938809)
+ - [Marathon Tank (any colour uk12, make sure can be returned in case of size)](https://www.weasie.co.uk/products/the-marathon-tank?variant=55310658044290)
 
 # Clothes:
  - [Haglofs Brand LS Tee Women (any colour, size M)](https://www.haglofs.com/en/women/tops-women/brand-ls-tee-women-6081382C4?variantId=7318841953649)
@@ -27,12 +29,15 @@
  - [The Fluxion Regular Chest Binder-Half-Black (size L)](https://thefluxion.com/product/black-binder/)
  - [FLOW Chest Binder CB10 (half length, white)](https://wivov.com/products/chestbinder-cb10?variant=48750328185117)
  - [SWIM Half Chest Binder CB12 Print Edition (smile, size L)](https://wivov.com/products/swim-half-chest-binder-cb12p)
+ - [Haglöfs Tee Women (M - not pink or yellow)](https://www.haglofs.com/en/women/tops-women/tops-shirt-tshirts-women/haglofs-tee-women-6076655SA)
+ - 
 
    
 # Art Materials
  - [TubeWringer 205 Medium Duty Tube Squeezer](https://www.jacksonsart.com/tubewringer-205-medium-duty-tube-squeezer)
  - [RGM Wooden Palette Knife Pack of 6](https://www.cassart.co.uk/rgm-wooden-palette-knife-pack-of-6--c/)
  - [Kaweco Sketch Up Pencil](https://cultpens.com/products/kaweco-sketch-up-pencil-matt-black-5-6mm?variant=43642551697651&gad_campaignid=20557170237)
+ - [JSP Force 8 Half Mask ABEK1 P3 Filters](https://www.protectivemasksdirect.co.uk/jsp-force-8-half-mask-abek1-p3-filters)
    
 # Other: 
  - [Saniderm Flex Tattoo Bandage Roll](https://saniderm.co.uk/products/flex-tattoo-bandage-roll-personal-10-in-x-2-yd)
@@ -43,6 +48,12 @@
  - [ONO signets (8 pack, emerald or lavender)](https://getono.com/products/signets-set?variant=45936052207843)
  - [ONO Scroller Steel fidget toy](https://getono.com/products/scroller-ss)
  - [The Starry Night by Van Gogh cross stitch kit](https://www.dmc.com/GB/en-GB/products/the-starry-night-advanced-cross-stitch-bookmark-kit?taxon_id=20)
+ - [Tripod](https://www.amazon.co.uk/Lamicall-67inch-Camera-Tripod-Stand/dp/B0FGX5CX2B/ref=sr_1_2_sspa?adgrpid=1175380291750147&dib=eyJ2IjoiMSJ9.buXEP8KuwL1nEqIU5ZZ1DdKCfM32kWb0U8mGSrNnVw5wvn-pNRGaXFpHxMwjH7R-SvVUEQcMPxD2pHPLji5ToXhKdbp4-75A3YgWwaoi_7oZIGcnwf1LXRLLyVPc1F9gj3IKgyTDDnIMXFhrlk_518445uiHAmsn34XjmdA-tSXyjhwRDmJsxCvzX_Uu8jK5gYmkqePJ7GSvUi-yrlbHf3KJ638WHdKWsyU_xVapk64.cyRHUFrx1hHp00gWUKdQNdHT_puf2LH_Jwomd5glCRA&dib_tag=se&gb=2&hvadid=73461495021958&hvbmt=be&hvdev=c&hvexpln=0&hvlocphy=41689&hvnetw=o&hvocijid=13426886320693849412--&hvqmt=e&hvtargid=kwd-73462007020701%3Aloc-188&hydadcr=5057_2465235_2242&keywords=tripod%2Bfor%2Bphone&mcid=d30b52e198aa3245af78ef0aa9c801eb&qid=1795792881&sr=8-2-spons&aref=9buN3vYcwB&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)
+ - [Anker Nano Charger (45W) with USB-C Cable](https://www.anker.com/uk/products/a2692?variant=47420395192495&ref=navMenu)
+ - [Jigsaw puzzles (any)](https://originaljigsaw.co.uk/collections/jigsaw-puzzles)
+ - [Different jigsaw puzzles (any 1000 or 2000 piece)](https://cloudberries.co.uk/collections/1000-piece-jigsaw-puzzles)
+ - [DIY Book Nook Kit - Wonder Library](https://uk.figuredart.com/products/diy-book-nook-kit-wonder-library)
+ - [Pixyls kits, any](https://pixyls.ca/en-gb/collections/pixyls?sort_by=price-descending)
 
 
 
