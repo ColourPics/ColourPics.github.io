@@ -19,6 +19,7 @@
  - [Hotel Chocolate hot choclate sachets (any flavour apart from mint or chilli)](https://www.hotelchocolat.com/uk/shop/collections/products/drinking-chocolate/hot-chocolate/)
  - [Shoyu Ramen Soup Base, 1 litre](https://www.souschef.co.uk/products/shoyu-ramen-soup-base)
  - [Cosmic Drop Lager Beer Bundle](https://beavertownbrewery.co.uk/products/cosmic-drop-lager-beer-bundle)
+ - [Maltodextrin - 2.5kg](https://www.bulk.com/uk/products/maltodextrin/bpb-malt-0000?o=MTc5LTMz)
  
 
 # Books: 
@@ -40,6 +41,7 @@ New or used, no preffarance really but links provided offer both options, feel f
  - [To Build a Fire by Jack London](https://www.awesomebooks.com/book/9780375752513/the-call-of-the-wild-white-fang-to-build-a-fire/used)
  - [All Systems Red by Martha Wells](https://www.awesomebooks.com/book/9780765397539/all-systems-red)
  - [Atlas of Human Anatomy for the Artist](https://www.waterstones.com/book/atlas-of-human-anatomy-for-the-artist/stephen-rogers-peck/9780195030952)
+ - [Around the Corner Crochet Borders](https://www.waterstones.com/book/around-the-corner-crochet-borders/edie-eckman//9781603425384?sv1=affiliate&sv_campaign_id=323889&awc=3787_1775812073_c147fbe4c42f124a8ae1f9f1224cbbfa&utm_source=323889&utm_medium=affiliate&utm_campaign=Kiesproduct+%22Google+Shopping+traffic%22)
 
 # Running/Hiking 
  - [Running socks, any crew or quater hight but fun desing (size S)](https://uk.stance.com/collections/womens-performance-socks?filter.p.m.filter.sock_height=Crew&filter.p.m.filter.sock_height=Quarter&filter.p.m.filter.activity=Run&filter.v.price.gte=&filter.v.price.lte=&sort_by=manual&page=2)
@@ -70,6 +72,7 @@ New or used, no preffarance really but links provided offer both options, feel f
  - [M+R Brass Sharpener](https://www.hamiltonpens.com/collections/mobius-ruppert/products/m-r-brass-pencil-sharpener-single-hole)
  - [Winson & Newton blanding medium](https://uk.winsornewton.com/collections/watercolour-mediums/products/watercolour-medium-blending-medium)
  - [Winson & Newton ox gall liquid](https://uk.winsornewton.com/collections/watercolour-mediums/products/watercolour-medium-ox-gall-liquid)
+ - [Reservoir & Tip Containers x 3 (lumos duo)](https://tomsstudio.com/products/reservoir-tip-containers-x-3?variant=45313870856467)
 A cass art gift card also works :)
 
 # Other 
