@@ -26,6 +26,7 @@
  - [Revivo Primus All Weather (any colour but super bright, Size 6, lowest available condition)](https://www.revivo.com/rev-primus-trail-iii-all-weather-fg-womens?colour=Safety+Yellow)
  - [Revivo Novus Mid (any colour, Size 6, lowest available condition)](https://www.revivo.com/rev-novus-mid-womens?colour=Sandstone)
  - [Revivo Tracker Textile AT (not red, Size 6, lowest available condition)](https://www.revivo.com/rev-tracker-textile-at-womens?colour=Obsidian)
+ - [Vaistoa Rento 2 (size 6, white or tan)](https://vaistoa.com/collections/summer-barefoot-shoes/products/rento-barefoot-canvas-sneakers?variant=57705650520389)
 
 # Art Materials
  - [Schmincke Horadam Gouache Set](https://www.cassart.co.uk/Schmincke-Horadam-Gouache-in-Metal-Tin-15ml-Assorted-Colours-Set-of-10/)
