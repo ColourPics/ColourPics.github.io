@@ -33,6 +33,7 @@
  - [Glass Palette](https://www.jacksonsart.com/new-wave-posh-table-top-glass-palette-16x20in-grey)
  - [Daylight Easel Lamp Go](https://www.cassart.co.uk/Daylight-Easel-Lamp-Go/)
  - [IKEA Alex (white)](https://www.ikea.com/gb/en/p/alex-drawer-unit-on-castors-white-stained-oak-effect-50473544/#content)
+ - [Lumos pro duo tip (any colour)](https://tomsstudio.com/products/lumos-pro-colour-block)
    
 # Other 
  - [Rotring 800](https://cultpens.com/products/rotring-800-drafting-pencil-silver)
