@@ -78,3 +78,6 @@ A cass art gift card also works :)
 # Other 
  - [Rico Ricorumi Glow in the Dark DK (at least 2 balls prefarably)](https://www.woolwarehouse.co.uk/yarn/rico-ricorumi-glow-in-the-dark-dk-white-001-25g)
  - [The Granny Square Flowers Card Deck](https://thewoollybrew.co.uk/collections/crochet/products/the-granny-square-flowers-card-deck)
+ - [Yarn gift card](https://www.traceymustard.com/products/gift-vouchers)
+ - [Crochet neck light](https://www.amazon.co.uk/dp/B0CBMKLC84?linkId=158c1996bb41364135f7d55112aa8c27&ref_=as_li_ss_tl&language=en_US&ar_srct=T1&tag=anneedepeler-21&linkCode=gt2&creatorsDisableRedirect=true&ar_su=https%3A%2F%2Fwww.amazon.com%2FGritin-Dimmable-Brightness-Comfortable-Lightweight%2Fdp%2FB0CBMKLC84%3FlinkCode%3Dsl1%26linkId%3D158c1996bb41364135f7d55112aa8c27%26th%3D1%26ref_%3Das_li_ss_tl%26language%3Den_US%26tag%3Dnimbleyoutube-20%26creatorsDisableRedirect%3Dtrue&ar_mt=DIRECT&th=1)
+ - 
