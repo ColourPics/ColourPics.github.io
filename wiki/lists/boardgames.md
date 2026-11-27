@@ -8,7 +8,7 @@
  - [Canvas: Finishing Touches (expansion, requires listing above)](https://www.board-game.co.uk/product/canvas-finishing-touches/) - £24.49
  - [Deep Sea Adventure](https://www.board-game.co.uk/product/deep-sea-adventure/) - £15.62
  - [Moon Adventure](https://zatu.com/products/kelp-standard-edition?_pos=1&_sid=c2d0c1cd1&_ss=r) - £20.05
- - [Nekojima](https://zatu.com/products/nekojima?_pos=1&_psq=nekojima&_ss=e&_v=1.0) - £27.59
+   
 ## £30<x<£50
 
  - [Junk Art Revolution](https://zatu.com/products/junk-ark-revolution?_pos=3&_psq=Junk+art&_ss=e&_v=1.0) - £32.36
