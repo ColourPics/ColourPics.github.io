@@ -27,6 +27,8 @@
  - [Revivo Novus Mid (any colour, Size 6, lowest available condition)](https://www.revivo.com/rev-novus-mid-womens?colour=Sandstone)
  - [Revivo Tracker Textile AT (not red, Size 6, lowest available condition)](https://www.revivo.com/rev-tracker-textile-at-womens?colour=Obsidian)
  - [Vaistoa Rento 2 (size 6, white or tan)](https://vaistoa.com/collections/summer-barefoot-shoes/products/rento-barefoot-canvas-sneakers?variant=57705650520389)
+ - [Gant Classic Regular Striped Poplin Shirt (Blue, Misty Lavender, M)](https://www.gant.co.uk/p/classic-regular-striped-poplin-shirt-misty-lavender/4300214-454)
+ - [LEFTY LOOSEY, RIGHTY TIGHTY CREWNECK (S)](https://yetch.studio/products/lefty-loosey-righty-tighty-crewneck)
 
 # Art Materials
  - [Schmincke Horadam Gouache Set](https://www.cassart.co.uk/Schmincke-Horadam-Gouache-in-Metal-Tin-15ml-Assorted-Colours-Set-of-10/)
@@ -46,3 +48,5 @@
  - [ONO Slider Steel fidget toy](https://getono.com/products/ono-slider-steel)
  - [Ploov³ 45x45 | Original (any size, any colour)](https://uk.stoov.com/products/ploov-s3-45x45-original?_gl=1*1xqhvcz*_up*MQ..*_ga*MTIzNDQ4NTg4MC4xNzYyOTAxNjY5*_ga_F09F4KQ47R*czE3OTU3OTA0MDIkbzIkZzAkdDE3OTU3OTA0MTgkajQ0JGwwJGgxNzYwNDYyNjU4)
  - [Anker Power Bank](https://www.anker.com/uk/products/a1695-anker-power-bank-25000mah-165w?variant=47420392833199&ref=navMenu)
+ - [Pride the Musical](https://pridethemusical.com/?utm_source=FB%2FINSTA&utm_medium=cpc&utm_campaign=120253021109550013&utm_content=120253021109560013&utm_term=120253973499360013&fbclid=PAaWdkbAVKvIBleHRuA2FlbQEwAHBkb2YCZmRpZBZRD74va2PVF4LDkIuxvMQt45ZWamNqYWRpZAGrOloTLReNc3J0YwZhcHBfaWQPMTI0MDI0NTc0Mjg3NDE0AAGnwngIbDC4nCJunRg5P-HiJZcQF-StuzAmZTHk96vCkUNY702gG6LxlyVuZek_aem_KDP4GqJMyIDZFl8jZIVrGg&utm_id=120253021109550013)
+ - [Anavrin Booknook kit (Any!)](https://byanavrin.com/en-gb/collections/book-nooks)
