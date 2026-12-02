@@ -73,6 +73,8 @@ New or used, no preffarance really but links provided offer both options, feel f
  - [Winson & Newton blanding medium](https://uk.winsornewton.com/collections/watercolour-mediums/products/watercolour-medium-blending-medium)
  - [Winson & Newton ox gall liquid](https://uk.winsornewton.com/collections/watercolour-mediums/products/watercolour-medium-ox-gall-liquid)
  - [Reservoir & Tip Containers x 3 (lumos duo)](https://tomsstudio.com/products/reservoir-tip-containers-x-3?variant=45313870856467)
+ - [Schmincke Horadam Aquarell Super Granulation Watercolour Dot Card with 50 Colours](https://www.cassart.co.uk/Schmincke-Horadam-Aquarell-Super-Granulation-Watercolour-Dot-Card-with-50-Colours/)
+ - [Colour Shaper Silicone Tool Grey Taper Point (size 10)](https://www.cassart.co.uk/colour-shaper-grey-taper-point-silicone-applicator/)
 A cass art gift card also works :)
 
 # Other 
