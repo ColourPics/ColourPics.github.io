@@ -22,9 +22,17 @@ List accurate 2/12/26
 
  - [Dreamfarm Supoon Sit Up Scraping Spoon](https://www.johnlewis.com/dreamfarm-supoon-sit-up-scraping-spoon-black/p115425464) - £9.95
 
+ - [OXO Softworks 500ml Angled Measuring Jug](https://www.argos.co.uk/product/3083433?utm_custom6=LIA&deeplink=true&gclsrc=aw.ds&&cmpid=GS001&_$ja=tsid:59157%7Cacid:898-274-0554%7Ccid:20247640952%7Cagid:%7Ctid:%7Ccrid:%7Cnw:x%7Crnd:13019566170938197160%7Cdvc:m%7Cadp:%7Cmt:%7Cloc:1007237&utm_source=Google&utm_medium=cpc&utm_campaign=20247640952&utm_term=3083433&utm_content=shopping&utm_custom1=&utm_custom2=898-274-0554&GPDP=true&gad_source=1&gad_campaignid=19663889715&gbraid=0AAAAAD9II9nUpSVdTKDX7oY01MGX2Pkvf&gclid=CjwKCAiAoL_YBhAnEiwADSU8Eo9Y87ujhx8Z_9ZGGL0AQNB9JEFueVsVQTSBFm8wX6asXghFl5wuxRoCIJIQAvD_BwE) - £4.25
+
+ - [blank board S (Blue)](https://ourgreenstory.com/en/sticky-whiteboard/whiteboard-blanco-board/s/?attribute_pa_color=green) - £11.95
+
 ## £20>x<£30
 
  -  [Baking tray](https://www.souschef.co.uk/products/usa-pan-large-cookie-sheet) - £22.99
+
+ -  [Alessi Kitchen Timer (blue)](https://uk.alessi.com/products/kitchen-timer-kitchen-timer) - £25
+
+ -  [To-Do Pad (M)](https://ourgreenstory.com/en/sticky-whiteboard/to-do-bord/to-do-blok/?attribute_pa_color=white&attribute_pa_size=medium) - £20.45
   
 
 ## £30>x<£60
@@ -53,6 +61,13 @@ List accurate 2/12/26
 
  - [Aarke Pure Filter Granules 9-pack](https://uk.aarke.com/products/pure-filter-granules-9-pack) - £51
 
+ - [Berry Gingham Linen Blend Pillowcases (Pair)(standard size, Berry Gingham)](https://www.pigletinbed.com/products/berry-gingham-100-linen-pillowcase-pair?variant=39853877461090&size=Standard&_gl=1*1p1eqt*_up*MQ..*_ga*MTEyMDQ5MjM1MS4xNzk2MjM3ODQ1*_ga_NLRS9RYCTJ*czE3OTYyMzc4NDUkbzEkZzAkdDE3OTYyMzc5NTIkajQ2JGwwJGgxMzQ0MzA3Nzk2) - £35
+
+ - [Berry 100% Linen Pillowcases (Pair)(Standard size, Berry)](https://www.pigletinbed.com/products/berry-linen-pillowcases?variant=40452497735778&size=Standard&_gl=1*1ff7v8b*_up*MQ..*_ga*MTEyMDQ5MjM1MS4xNzk2MjM3ODQ1*_ga_NLRS9RYCTJ*czE3OTYyMzc4NDUkbzEkZzAkdDE3OTYyMzgwODckajQxJGwwJGgxMzQ0MzA3Nzk2) - £41
+
+ - [sticky Monthly Planner (Blue, XL)](https://ourgreenstory.com/en/sticky-whiteboard/maandplanner/classic-maandplanner/?attribute_pa_color=blue&attribute_pa_size=2-months) - £47
+
+
 ## £60>x<£100
 
  - [Anova Vacuum Sealer](https://www.souschef.co.uk/products/anova-sous-vide-vacuum-sealer) - £63.99
@@ -66,6 +81,8 @@ List accurate 2/12/26
  - [IKEA Billy bookcase (brown walnut effect)](https://www.ikea.com/gb/en/p/billy-bookcase-brown-walnut-effect-50508652/#content) - £70
    
  - [Stainless Steel Deep Stock Pot 30cm](https://www.nisbets.co.uk/vogue-deep-stockpot-20500ml/t193) - £94.99
+
+ - [Berry Linen Blend Plain Fitted Sheet (Linen Belnd,King, Berry)] - £81
 
 ## x>£100
 
@@ -88,10 +105,18 @@ List accurate 2/12/26
  - [End grain chopping board (any)](https://hardwoodchoppingboards.co.uk/product-category/chopping-boards/) - £145-185
 
  - [Shoe Bench](https://www.debenhams.com/product/yqjjgl-3-tier-shoe-bench-with-cushioned-seat-walnut-80cm-entryway-solid-wood_p-6fc7dc02-37d8-4dcd-8dff-1f7a44a6a001?colour=Walnut&size=80cm) - £136
-
- - [Linen Fitted Sheet (king, tumaric)](https://bedthreads.co.uk/products/turmeric-100-flax-linen-fitted-sheet?variant=40706303262916) - £140
-
+  
  - [Aarke Kettle Steel](https://uk.aarke.com/products/kettle-steel) - £200
+
+ - [SPOOL TABLE (Red)](https://yetch.studio/products/spooltable?variant=54092456952118) - £546
+
+ - [LAUNDRY CHAIR (Green)](https://yetch.studio/products/laundry-chair?variant=54003126731062) - £858
+
+ - [Movable Wall Mounted Metal Hanger (silver, 12 hookd)](https://www.etsy.com/uk/listing/4393622863/movable-wall-mounted-metal-hanger-scarf?ref=elp_anchor_listing&pro=1&frs=1&variation0=7408871539&variation1=7468153078) - £159.22
+
+ - [Berry Gingham 100% Linen Duvet Cover (King, Berry Gingham)](https://www.pigletinbed.com/products/berry-gingham-100-linen-duvet-cover?variant=40079218606178&size=King) - £137
+
+
 
 ## Books
 
