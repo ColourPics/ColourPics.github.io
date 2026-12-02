@@ -40,6 +40,8 @@
  - [RGM Wooden Palette Knife Pack of 6](https://www.cassart.co.uk/rgm-wooden-palette-knife-pack-of-6--c/)
  - [Kaweco Sketch Up Pencil](https://cultpens.com/products/kaweco-sketch-up-pencil-matt-black-5-6mm?variant=43642551697651&gad_campaignid=20557170237)
  - [JSP Force 8 Half Mask ABEK1 P3 Filters](https://www.protectivemasksdirect.co.uk/jsp-force-8-half-mask-abek1-p3-filters)
+ - [Winsor & Newton Galeria Acrylic Gesso Primer (white, 2.5L)](https://www.cassart.co.uk/winsor-newton-galeria-gesso-primer/)
+ - [Daniel Smith Tube Primatek Watercolour 5ml Set of 6](https://www.cassart.co.uk/daniel-smith-tube-primatek-watercolour-5ml-set-of-6--c/)
    
 # Other: 
  - [Saniderm Flex Tattoo Bandage Roll](https://saniderm.co.uk/products/flex-tattoo-bandage-roll-personal-10-in-x-2-yd)
