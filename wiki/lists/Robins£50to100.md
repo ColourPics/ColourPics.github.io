@@ -37,6 +37,8 @@
  - [IKEA Alex (white)](https://www.ikea.com/gb/en/p/alex-drawer-unit-on-castors-white-stained-oak-effect-50473544/#content)
  - [Lumos pro duo tip (any colour)](https://tomsstudio.com/products/lumos-pro-colour-block)
  - [Scarva Steel Whirler](https://www.scarva.com/en/Scarva-Steel-Whirler---8-x-4--Banding-Wheel/m-1530.aspx)
+ - [Daniel Smith Jean Haines Master Artist Watercolour 5ml Set of 10](https://www.cassart.co.uk/Daniel-Smith-Jean-Haines-Master-Artist-Watercolour-5ml-Set-of-10/)
+ - [Schmincke Horadam Aquarell Super Granulation 15ml Urban Colours Set of 5](https://www.cassart.co.uk/Schmincke-Horadam-Aquarell-Super-Granulation-15ml-Urban-Colours-Set-of-5/)
    
 # Other 
  - [Rotring 800](https://cultpens.com/products/rotring-800-drafting-pencil-silver)
