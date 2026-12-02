@@ -31,7 +31,8 @@
  - [FLOW Chest Binder CB10 (half length, white)](https://wivov.com/products/chestbinder-cb10?variant=48750328185117)
  - [SWIM Half Chest Binder CB12 Print Edition (smile, size L)](https://wivov.com/products/swim-half-chest-binder-cb12p)
  - [Haglöfs Tee Women (M - not pink or yellow)](https://www.haglofs.com/en/women/tops-women/tops-shirt-tshirts-women/haglofs-tee-women-6076655SA)
- - 
+ - [Darn tough socks (M, Crew hight, any)](https://darntough.uk/collections/womens-lifestyle-socks-dress-casual)
+ - [Darn tough  running socks (M, Crew hight, any)](https://darntough.uk/collections/womens-running-socks)
 
    
 # Art Materials
