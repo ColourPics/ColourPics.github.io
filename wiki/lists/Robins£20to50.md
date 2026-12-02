@@ -58,6 +58,7 @@
  - [Different jigsaw puzzles (any 1000 or 2000 piece)](https://cloudberries.co.uk/collections/1000-piece-jigsaw-puzzles)
  - [DIY Book Nook Kit - Wonder Library](https://uk.figuredart.com/products/diy-book-nook-kit-wonder-library)
  - [Pixyls kits, any](https://pixyls.ca/en-gb/collections/pixyls?sort_by=price-descending)
+ - [PatchMaker 3.0 Kit](https://knitpatch.com/collections/shop-all/products/patch-maker)
 
 
 
