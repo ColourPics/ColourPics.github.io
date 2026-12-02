@@ -3,7 +3,7 @@ I prefer [Awesome Books](https://www.awesomebooks.com/), and I can usually find 
 
 List format is [Title] - [Author]
 
- - The Blue Book of Nebo = Manon Steffan Ros
+ - The Blue Book of Nebo - Manon Steffan Ros
  - The Butcher of Nazereth - David Scott Hay 
  - Timecode of a Face - Ruth Ozeki
  - The Science of Last Things - Ellen Wayland-Smith
@@ -49,7 +49,6 @@ List format is [Title] - [Author]
  - Foster - Claire Keegan
  - The Invention of Morel - Adolfo Bioy Casares
  - Termush - Sven Holm
- - All My Friends are Superheroes - Andrew Kaufman
  - When We Cease to Understand the World - Benjamin Labatut
  - Coup De Grace - Sofia Ajram
  - Die, My Love - Ariana Harwicz
@@ -104,7 +103,6 @@ List format is [Title] - [Author]
  - The Price of Victory - N.A.M Rodger
  - Why Nations Fail - James A. Robinson & Daron Acemoglu
  - A Tree Grows In Brooklyn - Betty Smith
- - Dead Silence - S.A. Barnes
  - Widow's Point - Richard Chizmar
  - Tusedays with Morrie - Mitch Albom
  - Truth of the Devine - Lindsay Ellis
@@ -128,15 +126,11 @@ List format is [Title] - [Author]
  - Children of the New World - Alexander Weinstein
  - Replaceable You - Mary Roach
  - When the Cranes Fly South - Lisa Ridzen & Alice Menzies
- - Endling - Maria Reva
  - Love Forms - Claire Adam
- - Autition - Katie Kitamura
  - The South - Tash Aw
  - Africa is not a Country - Dipo Faloyin
  - Psycho - Robert Bloch
  - Homegoing - Yaa Gyasi
- - Giovanni's Room - James Baldwin
- - The Fire Next Time - James Baldwin
  - I Who Have Never Known Men - Jacqueline Harpman
  - Ducks - Kate Beaton
  - There There - Tommy Orange
@@ -176,7 +170,6 @@ List format is [Title] - [Author]
  - Starless - Jacqueline Carey
  - What Should Be Wild - Julia Fine
  - Siren Queen - Nghi Vo
- - Corker - Hannah Crosbie
  - Our Wives Under The Sea - Julia Armfield
  - To Sleep in a Sea of Stars - Christopher Paolini
  - Wild Seed - Octavia E. Butler
@@ -187,7 +180,6 @@ List format is [Title] - [Author]
  - Hermetica - Alan Lea
  - House of Leaves - Mark Z. Danielewski
  - The Sting of Victory - S.D. Simper
- - Lord's Dome - E.D.E Bell
  - Godly Heathens - H. E. Edgman
  - The Man-Butcher Prize - Charles X. Cross
  - Ammonite - Nicola Griffith
