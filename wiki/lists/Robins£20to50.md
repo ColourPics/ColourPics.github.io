@@ -33,6 +33,8 @@
  - [Haglöfs Tee Women (M - not pink or yellow)](https://www.haglofs.com/en/women/tops-women/tops-shirt-tshirts-women/haglofs-tee-women-6076655SA)
  - [Darn tough socks (M, Crew hight, any)](https://darntough.uk/collections/womens-lifestyle-socks-dress-casual)
  - [Darn tough  running socks (M, Crew hight, any)](https://darntough.uk/collections/womens-running-socks)
+ - [Women's Meskel T-shirt (size 12, not the orange colours)](https://finisterre.com/products/womens-organic-cotton-meskel-t-shirt-white)
+ - [Women's Eldon Long Sleeve T-shirt (not red or brown, size 12)](https://finisterre.com/products/womens-eldon-crew-organic-cotton-black)
 
    
 # Art Materials
