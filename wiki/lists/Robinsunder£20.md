@@ -33,7 +33,6 @@ New or used, no preffarance really but links provided offer both options, feel f
  - [Before the Coffee Gets Cold by Toshikazu Kawaguchi](https://www.awesomebooks.com/book/9781529029581/before-the-coffee-gets-cold)
  - [The Last Wish by Andrzej Sapkowski](https://www.awesomebooks.com/book/9781473226401/the-last-wish/used)
  - [Criminal Volume 1: Coward by Ed Brubaker](https://www.awesomebooks.com/book/9781534370906/criminal-volume-1-coward-new-edition)
- - [The Emperor of Gladness by Ocean Vuong](https://www.awesomebooks.com/book/9781787335400/the-emperor-of-gladness)
  - [Empire of Silence by Christopher Ruocchio](https://www.awesomebooks.com/book/9781473218277/empire-of-silence)
  - [The Priory of the Orange Tree by Samantha Shannon](https://www.awesomebooks.com/book/9781408883358/the-priory-of-the-orange-tree)
  - [Wild Dark Shore by Charlotte McConaghy](https://www.awesomebooks.com/book/9781250827951/wild-dark-shore)
