@@ -18,6 +18,7 @@
 # Art
    - [Daylight Artist Studio Lamp V2](https://www.cassart.co.uk/Daylight-Artist-Studio-Lamp-2/)
    - [Arches Aquarelle Watercolour Block 300gsm Cold Pressed (46cm x 61cm)](https://www.cassart.co.uk/arches-aquarelle-watercolour-block-300gsm-not/)
+   - [Daylight Lumi Task Lamp](https://www.cassart.co.uk/daylight-lumi-task-lamp--c/)
 
 
 # Other 
