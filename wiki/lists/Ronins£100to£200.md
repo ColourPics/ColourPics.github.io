@@ -3,7 +3,8 @@
  -  [Ultimate Direction RACE VEST 12L 2025 (white, size M)](https://www.ultramarathonrunningstore.com/Ultimate-Direction-ULTRA-VEST-12L-p/uduv12l.htm)
  -  [Haglofs L.I.M GTX Pant Women (black, M) but because trousers dont tend to fit me well, make sure they can be returned just in case!](https://www.haglofs.com/en/women/bottoms-women/bottoms-trousers-women/bottoms-trousers-overtrousers-women/lim-gtx-pant-women-6065502C5?variantId=7318841694177)
  -  [Introduction to Scrambling course](https://www.themountaineeringcompany.co.uk/mountaineeringcourses/introduction-to-scrambling/)
- -  [MUDTALON™ SPEED V2 Womens(Black/Green, size 6)(make sure can be returend)](https://www.inov8.com/mudtalon-speed-v2-womens)
+ -  [MUDTALON™ V2 Womens (size 6, width wide)](https://www.inov8.com/mudtalon-v2-womens)
+ -  [North Face  Altamesa 500 V2 Trail Running Shoes (Size 6, colour White Ash-Opal Frost)](https://www.thenorthface.com/en-gb/p/shoes-747784/women-s-altamesa-500-v2-trail-running-shoes-NF0A8DB3?color=L6N&im_ref=yhiQYmzJRxycTdRznN0diSlSUkrROFUoC18szo0&sharedid=runnersworld.co.uk&irpid=10078&utm_source=impact&utm_medium=affiliate&utm_campaign=Skimbit+Ltd.&utm_content=GB&irgwc=1&afsrc=1)
 
 # Clothes and Jewlery:
  - [Vaistoa Uoma 4 Winter (brown, size 6)](https://vaistoa.com/collections/winter-barefoot-shoes/products/uoma-winter-barefoot-trekking-boots)
