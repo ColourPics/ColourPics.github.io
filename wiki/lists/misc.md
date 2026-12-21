@@ -32,8 +32,6 @@ Accurate 2/12/26
 
  - [Schiek 2004 (S)](https://schiek.com/collections/belts/products/model-2004-bestweightliftingbelt?variant=45234873860392) - £51
 
- - [Suunto heart rate strap](https://www.suunto.com/en-gb/Products/Heart-Rate-Belts/suunto-smart-heart-rate-belt/) - £59
-
 ## £60>x<£100
 
  - [Orangatang Caguma 77a](https://vandemlongboardshop.co.uk/products/orangatang-caguama-wheels-85mm) - £74.95
