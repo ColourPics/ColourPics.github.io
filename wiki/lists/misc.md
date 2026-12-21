@@ -14,10 +14,14 @@ Accurate 2/12/26
 
  - [Dominant Industry Standard Ink (Any colour)](https://cultpens.com/products/dominant-industry-standard-bottled-ink-25ml) - £8.50
 
+ - [Amazefit Armband](https://uk.amazfit.com/products/helio-arm-band?variant=53757344219349) - £14.90
+
 
 ## £20>x<£30
 
  - [Epomaker EK21 (Retro White)](https://www.mechlands.com/products/epomaker-ek21) - £27
+
+ - [HeroClip Large](https://www.decathlon.co.uk/p/mp/gear-aid-heroclip-large-hanger/7de00e00-af10-4503-b109-3284339d5247/c5) - £22
 
 
 ## £30>x<£60
@@ -35,6 +39,8 @@ Accurate 2/12/26
  - [Orangatang Caguma 77a](https://vandemlongboardshop.co.uk/products/orangatang-caguama-wheels-85mm) - £74.95
 
  - [Wonderboom 4 Speaker](https://www.ultimateears.com/en-gb/shop/p/wonderboom-4.984-001896) - £89.99
+
+ - [Amazefit Helio Strap](https://uk.amazfit.com/products/helio-strap) - £99
 
 ## x>£100
 
