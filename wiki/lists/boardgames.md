@@ -1,8 +1,6 @@
 ## x<£30
 
  - [Eat the Reich](https://rowanrookanddecard.com/product/eat-the-reich/?v=7885444af42e) - £25
- - [Kingdomino](https://www.board-game.co.uk/product/kingdomino/) -£15.15
-
  - [Cryptid](https://www.board-game.co.uk/product/cryptid/) - £24.75
  - [Canvas: Reflections (expansion, requires listing above)](https://www.board-game.co.uk/product/canvas-reflections/) - £22
  - [Canvas: Finishing Touches (expansion, requires listing above)](https://www.board-game.co.uk/product/canvas-finishing-touches/) - £25.80
@@ -14,7 +12,6 @@
  - [Junk Art Revolution](https://zatu.com/products/junk-ark-revolution?_pos=3&_psq=Junk+art&_ss=e&_v=1.0) - £32.45
  - [Cascadia](https://www.board-game.co.uk/product/cascadia/) - £33.95
  - [Tzolk'in](https://www.board-game.co.uk/product/tzolkin-mayan-calendar/) - £36.99
- - [Agricola](https://www.board-game.co.uk/product/agricola/) - £32.15
  - [Power Grid](https://www.board-game.co.uk/product/power-grid/) - £35.19
  - [Canvas Delux](https://www.board-game.co.uk/product/canvas-deluxe) - £47.99
  - [Dinosaur Island](https://www.board-game.co.uk/product/dinosaur-island/) - £47.32
